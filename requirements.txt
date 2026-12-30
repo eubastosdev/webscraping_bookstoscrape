@@ -1,5 +1,3 @@
 beautifulsoup4
-urllib
-urllib.request
 pandas
 openpyxl

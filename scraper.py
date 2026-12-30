@@ -1,3 +1,4 @@
+from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 from bs4 import BeautifulSoup
 import pandas as pd
@@ -26,7 +27,7 @@ else:
         titulo = livro.find('h3').find('a')['title']
         avaliacao = livro.find('p', class_='star-rating')['class'][1]
         preco = livro.find('p', class_='price_color').get_text(strip=True)
-        link = 'https://books.toscrape.com/catalogue/' + livro.find('a')['href']
+        link = urljoin(url, livro.find('a')['href'])
 
         dados_livros.append({
             'posicao': indice + 1,
