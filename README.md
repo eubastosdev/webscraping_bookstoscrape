@@ -27,13 +27,11 @@ cd webscraping_bookstoscrape
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 
-pip install beautifulsoup4 pandas openpyxl
+pip install -r requirements.txt
 python scraper.py
 ```
 
 Cada execução substitui o arquivo `relatorio_livros.xlsx`.
-
-> Instale os pacotes com o comando acima, e não pelo `requirements.txt`: o arquivo lista `urllib`, que já vem com o Python e não existe no PyPI, então a instalação por ele falha.
 
 ## Exemplo de resultado
 
@@ -55,8 +53,6 @@ requirements.txt         Dependências
 
 ## Próximos passos
 
-- [ ] Remover `urllib` e `urllib.request` do `requirements.txt`
-- [ ] Corrigir a coluna `link`, que repete o trecho `catalogue/` no endereço
 - [ ] Percorrer todas as páginas do catálogo
 - [ ] Converter a avaliação (`One`, `Two`, `Three`...) em número
 - [ ] Tratar erros de rede
@@ -67,7 +63,7 @@ O Books to Scrape existe para esse tipo de exercício. Antes de coletar dados de
 
 ## Licença
 
-Distribuído sob a licença MIT.
+Distribuído sob a [licença MIT](LICENSE).
 
 ## Autor
 
